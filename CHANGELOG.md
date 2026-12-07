@@ -3,6 +3,12 @@
 Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/),
 die Nummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
+## 1.2.1 — 2026-12-07
+
+### Behoben
+- `SKILL.md`: Die Beschreibung steht jetzt als YAML-Block. Der Doppelpunkt in
+  „Aufruf: /tacheles …“ brach den Parser ab, und die Installation übersprang das Skill.
+
 ## 1.2.0 — 2026-09-15
 
 ### Neu

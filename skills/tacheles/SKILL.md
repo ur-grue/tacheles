@@ -1,6 +1,7 @@
 ---
 name: tacheles
-description: Redigiert deutsche Texte wie ein erfahrener Redakteur – Slop raus, Substanz bleibt, Stil nach Wahl. Verwenden, sobald ein deutscher Text überarbeitet, redigiert, lektoriert, gekürzt, geglättet, „humanisiert“, „entsloppt“, verständlicher, einfacher, klarer, eleganter oder „weniger nach KI“ klingen soll; wenn jemand einen Text „im Stil von“ Wolf Schneider, Tucholsky, Kästner, Kisch, Kafka, Fontane, Thomas Mann oder Thomas Bernhard will; wenn eine Stufe zwischen einfach und ausführlich gewünscht ist (auch „Leichte Sprache“, „für Laien“, „für Vorstand“, „für Fachpublikum“); und immer, wenn Claude selbst einen längeren deutschen Sachtext, Artikel, Bericht, Newsletter, Blogpost oder eine wichtige E-Mail schreibt. Aufruf: /tacheles [1-5] [stil] [text oder datei].
+description: >-
+  Redigiert deutsche Texte wie ein erfahrener Redakteur – Slop raus, Substanz bleibt, Stil nach Wahl. Verwenden, sobald ein deutscher Text überarbeitet, redigiert, lektoriert, gekürzt, geglättet, „humanisiert“, „entsloppt“, verständlicher, einfacher, klarer, eleganter oder „weniger nach KI“ klingen soll; wenn jemand einen Text „im Stil von“ Wolf Schneider, Tucholsky, Kästner, Kisch, Kafka, Fontane, Thomas Mann oder Thomas Bernhard will; wenn eine Stufe zwischen einfach und ausführlich gewünscht ist (auch „Leichte Sprache“, „für Laien“, „für Vorstand“, „für Fachpublikum“); und immer, wenn Claude selbst einen längeren deutschen Sachtext, Artikel, Bericht, Newsletter, Blogpost oder eine wichtige E-Mail schreibt. Aufruf: /tacheles [1-5] [stil] [text oder datei].
 argument-hint: "[Stufe 1-5] [Stil] [Text oder Datei]"
 allowed-tools: Bash(python3 *), Read, Write
 ---

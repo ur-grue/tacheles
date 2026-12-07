@@ -45,4 +45,4 @@ body:
     attributes:
       label: Version
       description: Aus .claude-plugin/plugin.json oder der Tag, den du benutzt.
-      placeholder: "1.2.0"
+      placeholder: "1.2.1"

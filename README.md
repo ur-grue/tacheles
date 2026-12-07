@@ -16,7 +16,7 @@ Ein Werkzeug aus der Werkstatt von [Autopunk](https://autopunk.io/?utm_source=gi
 [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-1d1b16)](LICENSE)
 [![Claude Code Plugin](https://img.shields.io/badge/Claude%20Code-Plugin-d97757)](https://code.claude.com/docs/en/plugins)
 [![Ohne Abhängigkeiten](https://img.shields.io/badge/Python%203-ohne%20Abh%C3%A4ngigkeiten-2f6b46)](skills/tacheles/scripts/messen.py)
-[![Version 1.2.0](https://img.shields.io/badge/Version-1.2.0-6b6257)](CHANGELOG.md)
+[![Version 1.2.1](https://img.shields.io/badge/Version-1.2.1-6b6257)](CHANGELOG.md)
 
 </div>
 
